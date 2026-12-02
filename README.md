@@ -44,6 +44,7 @@ wrong.
 | `tools/make_tests.py` | Builds shuffled test videos with known order: ffmpeg test sources passed through H.264, plus optional real clips |
 | `tools/evaluate.py` | Runs the solver on test videos and reports neighbour accuracy and Kendall tau |
 | `examples/digits/` | The provided five-frame example |
+| `RESUME.pdf` | My resume |
 
 ## Testing
 
